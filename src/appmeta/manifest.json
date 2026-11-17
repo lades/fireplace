@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "me.molodtsov.fireplace",
+  "name": "Fireplace",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "Flames across the whole display. Turn the wheel to stoke them.",
+  "author": "Yury Molodtsov",
+  "heap_size_kib": 384
+}

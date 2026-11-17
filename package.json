@@ -1,0 +1,27 @@
+{
+  "name": "fireplace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A pixel fireplace for BUSY Bar.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "busy-cli build",
+    "app:install": "node --env-file-if-exists=.env scripts/install.mjs",
+    "app:run": "node --env-file-if-exists=.env scripts/install.mjs --launch-only",
+    "preview": "node scripts/preview.mjs",
+    "check": "node scripts/check.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "frames": "node scripts/frames.mjs",
+    "generate": "node scripts/frames.mjs"
+  },
+  "devDependencies": {
+    "@busy-app/cli": "^0.6.0",
+    "prettier": "3.9.10"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
